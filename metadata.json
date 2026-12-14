@@ -1,0 +1,6 @@
+{
+  "name": "TakeDecor – Decoração de Festas e Eventos em Diadema",
+  "description": "Decoração personalizada de festas infantis, aniversários, chá revelação, chá de bebê e eventos especiais em Diadema – SP e região do ABC Paulista.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
